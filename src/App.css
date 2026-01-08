@@ -1,0 +1,83 @@
+/* 全体の基本設定 */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb;
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+
+/* 画面中央に寄せる */
+.app-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 見出し */
+h2 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* 共通ボタン */
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ===== クイズ画面用 ===== */
+.score {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.quiz-image {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 選択肢ボタン */
+.choice-button {
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: #e9eef8;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.choice-button:hover {
+  background-color: #dce6f7;
+}
+
+/* ===== ランキング用 ===== */
+ol {
+  padding-left: 20px;
+}
+
+li {
+  padding: 8px;
+  margin-bottom: 6px;
+  background-color: #f0f4ff;
+  border-radius: 6px;
+}
+
+li:first-child {
+  background-color: gold;
+  font-weight: bold;
+}
